@@ -3,7 +3,9 @@ import axios from "axios";
 import { getUrl } from "../../APP/picker/utils";
 const initialState = {
   user: null,
-  isAuthenticated: JSON.parse(sessionStorage.getItem("isAuthenticated")),
+  isAuthenticated: JSON.parse(
+    sessionStorage.getItem("isAuthenticated") || "false"
+  ),
   isLoading: false,
   error: null,
 };

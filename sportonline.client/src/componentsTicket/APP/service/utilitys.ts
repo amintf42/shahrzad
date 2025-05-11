@@ -14,7 +14,7 @@ export const getToken = () => {
   return localStorage.getItem("token");
 };
 
-export const showMessage = (type, message) => {
+export const showMessage = (type: number, message: string) => {
   if (type == 2) {
     toast.error(message, {
       position: "top-right",

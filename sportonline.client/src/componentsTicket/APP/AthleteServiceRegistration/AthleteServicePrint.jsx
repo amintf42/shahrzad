@@ -1,5 +1,7 @@
 import axios from "axios";
-import QRCode from "qrcode.react";
+// import QRCode from "qrcode.react";
+import { QRCodeSVG } from "qrcode.react";
+
 import { getUrl } from "../picker/utils";
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
@@ -225,7 +227,7 @@ const AthleteServicePrint = () => {
             <div
               style={{ width: "100%", marginTop: "15px", marginBottom: "15px" }}
             >
-              <QRCode value={data?.id} size={180} />
+              <QRCodeSVG value={data?.id} size={180} />
             </div>
           </div>
 

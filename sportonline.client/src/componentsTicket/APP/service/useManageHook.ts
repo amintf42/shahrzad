@@ -20,7 +20,8 @@ const useManageHook = <T>(url: string) => {
   };
   const [item, setItem] = useState<T>({} as T);
   const [list, setList] = useState<T[]>([]);
-  const [search, setSearch] = useState({});
+  // const [search, setSearch] = useState({});
+  const [search, setSearch] = useState<{ [key: string]: string }>({});
   const [isLoading, setIsLoading] = useState<boolean>(false);
   const [pageSize, setPageSize] = useState<number>(50);
   const [pageNo, setPageNo] = useState<number>(1);
@@ -30,7 +31,7 @@ const useManageHook = <T>(url: string) => {
   const formRef = useRef<HTMLFormElement>(null);
   const formIsValid = (): boolean => {
     var form = formRef?.current;
-    if (form.checkValidity() === false) {
+    if (form && form.checkValidity() === false) {
       setValidated(true);
       return false;
     }
@@ -159,8 +160,7 @@ const useManageHook = <T>(url: string) => {
             showMessage(res.data.type, res.data.message);
           }
         });
-    } catch (error) {
-    }
+    } catch (error) {}
   };
   const updateItem = async (id: number) => {
     if (!formIsValid()) return;

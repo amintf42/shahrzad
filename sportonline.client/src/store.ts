@@ -1,7 +1,7 @@
 import { configureStore } from "@reduxjs/toolkit";
 
 // import rootReducer from "./reducers/rootReducer.js";
-import rootReducer from "./reducers/rootReducer.js";
+import rootReducer from "./reducers/rootReducer";
 import formDataReducer from "./APP/slice/formDataSlice.js";
 import complexReducer from "./APP/Api/services.js";
 import modalHolder from "./APP/slice/modalSlie.js";

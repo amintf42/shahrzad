@@ -82,11 +82,11 @@ function AppSportOnline() {
           <Route
             path="/"
             element={
-              //   <ProtectedRoute
-              //     isAuthenticated={isAuthenticated}
-              //     Component={Home}
-              //   />
-              <Home />
+              <ProtectedRoute
+                isAuthenticated={isAuthenticated}
+                Component={Home}
+              />
+              // <Home />
             }
           />
 

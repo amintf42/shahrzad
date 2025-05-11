@@ -6,7 +6,7 @@ import { getToken, getUrl } from "../../APP/picker/utils";
 const initialState = {
   menu: {},
   isLoading: false,
-  error: null,
+  error: null as string | null,
 };
 
 export const menuAsync = createAsyncThunk("auth/login", async () => {
@@ -43,7 +43,7 @@ const menuSlice = createSlice({
       .addCase(menuAsync.rejected, (state, action) => {
         state.isLoading = false;
 
-        state.error = action.error.message;
+        state.error = action.error.message || null;
       });
   },
 });
