@@ -1,0 +1,98 @@
+﻿.gym-little-container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+    flex-wrap: nowrap;
+}
+
+.gym-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gym-image {
+    width: 85px;
+    height: 85px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.gym-details {
+    text-align: right;
+    padding: 0 10px; /* Add padding */
+}
+
+
+.gym-title {
+    font-family: 'IRANSansXFaNum';
+    color: black;
+    margin-right: 10px;
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.gym-address {
+    margin-right: 15px;
+    color: black;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-top: 8px; /* Adjust margin */
+}
+
+.gym-button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.gym-button {
+    width: 80px !important;
+    height: 27px !important;
+    box-shadow: none !important;
+    border-radius: 3px !important;
+    font-family: "IRANSansXFaNum" !important;
+    background-color: #3080e3 !important;
+    font-size: 12px !important;
+    padding: 0 !important;
+}
+
+    .gym-button:hover {
+        box-shadow: none !important;
+    }
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .gym-address {
+        font-size: 11px;
+        margin-right: 10px;
+    }
+
+    .gym-title {
+        font-size: 14px;
+        margin-right: 5px;
+    }
+}
+
+@media (max-width: 500px) {
+    .gym-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .gym-address {
+        font-size: 10px;
+        margin-right: 5px;
+        margin-top: 6px;
+    }
+
+    .gym-title {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,561 @@
+/* src/assets/css/main.css */
+
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('./assets/fonts/Woff2/IRANSansXFaNum-Regular.woff2') format('woff2'), url('./assets/fonts/Woff/IRANSansXFaNum-Regular.woff') format('woff'), url('./assets/fonts/ttf/IRANSansXFaNum-Regular.ttf') format('truetype');
+    font-weight: 400; /* Regular */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('./assets/fonts/Woff2/IRANSansXFaNum-Bold.woff2') format('woff2'), url('./assets/fonts/Woff/IRANSansXFaNum-Bold.woff') format('woff'), url('./assets/fonts/ttf/IRANSansXFaNum-Bold.ttf') format('truetype');
+    font-weight: 900; /* Bold */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('./assets/fonts/Woff2/IRANSansXFaNum-Light.woff2') format('woff2'), url('./assets/fonts/Woff/IRANSansXFaNum-Light.woff') format('woff'), url('./assets/fonts/ttf/IRANSansXFaNum-Light.ttf') format('truetype');
+    font-weight: 300; /* Light */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('./assets/fonts/Woff2/IRANSansXFaNum-Medium.woff2') format('woff2'), url('./assets/fonts/Woff/IRANSansXFaNum-Medium.woff') format('woff'), url('./assets/fonts/ttf/IRANSansXFaNum-Medium.ttf') format('truetype');
+    font-weight: 500; /* Medium */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('./assets/fonts/Woff2/IRANSansXFaNum-Thin.woff2') format('woff2'), url('./assets/fonts/Woff/IRANSansXFaNum-Thin.woff') format('woff'), url('./assets/fonts/ttf/IRANSansXFaNum-Thin.ttf') format('truetype');
+    font-weight: 100; /* Thin */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IRANSansXFaNum';
+    src: url('./assets/fonts/Woff2/IRANSansXFaNum-UltraLight.woff2') format('woff2'), url('./assets/fonts/Woff/IRANSansXFaNum-UltraLight.woff') format('woff'), url('./assets/fonts/ttf/IRANSansXFaNum-UltraLight.ttf') format('truetype');
+    font-weight: 200; /* UltraLight */
+    font-style: normal;
+}
+
+* {
+    font-family: 'IRANSansXFaNum';
+    font-weight: 400; /* Default to Regular */
+}
+
+
+body {
+    font-family: 'IRANSansXFaNum' !important;
+    direction: rtl !important;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3080e3;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.mobile-session-single {
+  width: 100%;
+  padding: 20px;
+  margin: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid #3080e3;
+  border-radius: 15px;
+}
+
+.delete-filters-btn {
+  transition: 0.3s all;
+  background: none;
+  border: 1px solid gray;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  height: 30px;
+  min-width: 30px;
+  cursor: pointer;
+}
+
+.delete-filters-btn:hover {
+  border: 1px solid #3080e3;
+}
+
+.dot {
+  cursor: pointer;
+  transition: 0.3s all;
+  width: 5px;
+  height: 5px;
+  background-color: #3080e381;
+  border-radius: 50%;
+  margin: 5px;
+}
+
+.dot-choosen {
+  cursor: pointer;
+  transition: 0.3s all;
+  width: 15px;
+  height: 5px;
+  background-color: #3080e3;
+  border-radius: 10px;
+  margin: 5px;
+}
+
+.slide {
+  transition: 0.3s all;
+  opacity: 0.5;
+}
+
+#header-container {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(252, 252, 252);
+  padding: 15px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#center {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#cart-btn {
+  width: 120px;
+  height: 37px;
+  border-radius: 10px;
+  background-color: #3080e3;
+  margin: 0 10px;
+}
+
+#cart-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5px;
+  transition: 0.3s ease-in;
+}
+
+#cart-btn:hover {
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background-color: #2b71c7;
+  cursor: pointer;
+}
+
+#cart-count {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: white;
+  color: #3080e3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#header-big {
+  display: flex;
+  align-items: center;
+}
+
+@media only screen and (max-width: 600px) {
+  #center {
+    width: 100%;
+  }
+
+  #header-container {
+    background-image: url("https://web.shahrzaad.city/assets/home-background-850a8c8e.svg");
+  }
+
+  #header-big {
+    display: none;
+  }
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 1px;
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  #header-container {
+    background-image: url("https://web.shahrzaad.city/assets/home-background-850a8c8e.svg");
+  }
+
+  #header-big {
+    display: none;
+  }
+
+  #center {
+    width: 100%;
+  }
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 1px;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  #header-container {
+    background-image: none;
+  }
+
+  #header-big {
+    display: flex;
+  }
+
+  #center {
+    width: 90%;
+  }
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 1px;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  #header-container {
+    background-image: none;
+  }
+
+  #header-big {
+    display: flex;
+  }
+
+  #center {
+    width: 80%;
+  }
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 3px;
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  #header-container {
+    background-image: none;
+  }
+
+  #header-big {
+    display: flex;
+  }
+
+  #center {
+    width: 80%;
+  }
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 3px;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.gym {
+  height: 350px;
+  border: 1px solid rgb(200, 200, 200);
+  box-shadow: 0 0 3px lightgray;
+  border-radius: 10px;
+  margin: 10px 20px;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 10px;
+}
+
+.badge {
+  height: 45px;
+  padding: 5px 15px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(168, 168, 168);
+  border-radius: 12px;
+  margin: 0 5px;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.badge-selected {
+  height: 45px;
+  padding: 5px 15px;
+  display: flex;
+  align-items: center;
+  color: #3080e3;
+  justify-content: center;
+  border: 1px solid #3080e3;
+  border-radius: 15px;
+  margin: 0 5px;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gym:hover {
+  box-shadow: 0 0 15px lightgray;
+  transform: translateY(-3px);
+}
+
+.gym-little {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 10px 15px;
+  /* border-bottom: 1px solid rgb(234, 234, 234); */
+  padding-bottom: 15px;
+}
+
+@media only screen and (max-width: 600px) {
+  .gym {
+    display: none;
+  }
+
+  .list {
+    width: 100%;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .badges-container {
+    width: 100%;
+  }
+  .item-single {
+    width: 100%;
+  }
+  .desktop-table-container {
+    display: none;
+  }
+  .mobile-table-container {
+    display: block;
+  }
+  .custom-header {
+    display: none;
+  }
+  .is-desktop {
+    width: 100%;
+    background-color: #f5f5f5;
+  }
+  .mobile-address {
+    display: inline;
+  }
+  .desktop-address {
+    display: none;
+  }
+  .gym-single-container {
+    width: 100%;
+  }
+  .desktop-slider {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 600px) {
+  .gym {
+    display: none;
+  }
+
+  .list {
+    width: 100%;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .badges-container {
+    width: 100%;
+  }
+
+  .item-single {
+    width: 100%;
+  }
+  .desktop-table-container {
+    display: none;
+  }
+  .mobile-table-container {
+    display: block;
+  }
+  .is-desktop {
+    width: 100%;
+  }
+  .mobile-address {
+    display: inline;
+  }
+  .desktop-address {
+    display: none;
+  }
+  .gym-single-container {
+    width: 100%;
+  }
+  .desktop-slider {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .gym {
+    display: flex;
+    width: 40%;
+  }
+
+  .list {
+    width: 80%;
+  }
+
+  .search-box {
+    width: 80%;
+  }
+
+  .badges-container {
+    width: 80%;
+  }
+
+  .item-single {
+    width: 100%;
+  }
+  .desktop-table-container {
+    display: block;
+  }
+  .mobile-table-container {
+    display: block;
+  }
+  .is-desktop {
+    width: 90%;
+  }
+  .mobile-address {
+    display: inline;
+  }
+  .desktop-address {
+    display: none;
+  }
+  .gym-single-container {
+    width: 100%;
+  }
+  .desktop-slider {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+  .gym {
+    display: flex;
+    width: 28%;
+  }
+
+  .list {
+    width: 70%;
+  }
+
+  .search-box {
+    width: 70%;
+  }
+
+  .badges-container {
+    width: 70%;
+  }
+
+  .item-single {
+    width: 48%;
+  }
+  .desktop-table-container {
+    display: block;
+  }
+  .mobile-table-container {
+    display: none;
+  }
+  .is-desktop {
+    width: 85%;
+  }
+  .mobile-address {
+    display: none;
+  }
+  .desktop-address {
+    display: inline;
+  }
+  .gym-single-container {
+    width: 80%;
+  }
+  .desktop-slider {
+    display: flex;
+  }
+}
+
+@media only screen and (min-width: 1200px) {
+  .gym {
+    display: flex;
+    width: 28%;
+  }
+
+  .list {
+    width: 70%;
+  }
+
+  .search-box {
+    width: 70%;
+  }
+
+  .badges-container {
+    width: 70%;
+  }
+
+  .item-single {
+    width: 48%;
+  }
+  .desktop-table-container {
+    display: block;
+  }
+  .mobile-table-container {
+    display: none;
+  }
+
+  .is-desktop {
+    width: 85%;
+  }
+  .mobile-address {
+    display: none;
+  }
+  .desktop-address {
+    display: inline;
+  }
+  .gym-single-container {
+    width: 80%;
+  }
+  .desktop-slider {
+    display: flex;
+  }
+}

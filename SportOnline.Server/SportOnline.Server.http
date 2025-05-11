@@ -1,0 +1,6 @@
+@SportOnline.Server_HostAddress = http://localhost:5055
+
+GET {{SportOnline.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,22 @@
+﻿@media print {
+    .print-container {
+        display: block !important; /* Force content to be visible when printing */
+    }
+
+    body * {
+        visibility: hidden; /* Hide all elements on the body when printing */
+    }
+
+    .print-container, .print-container * {
+        visibility: visible; /* Show only the content within .print-container when printing */
+    }
+
+    .print-container {
+        position: absolute;
+        left: 0;
+        top: 0; /* Adjust positioning as needed for printing */
+        width: 100%; /* Adjust width as needed for printing */
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}

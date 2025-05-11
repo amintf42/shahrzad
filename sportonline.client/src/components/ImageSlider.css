@@ -1,0 +1,32 @@
+.slide-image {
+    width: 100%;
+    object-fit: cover;
+    height: 300px;
+}
+
+.desktop-slider {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.dot-choosen {
+    width: 10px;
+    height: 10px;
+    background-color: #64b7f1;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}

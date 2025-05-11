@@ -1,0 +1,122 @@
+﻿.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    direction: rtl;
+    width: 100%;
+}
+
+.card-header {
+    width: 100%;
+    margin-bottom: 20px;
+    background-color: transparent;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    margin-top: 30px;
+    margin-right: 16px;
+}
+
+.header-title {
+    margin-right: 20px;
+    font-weight :700;
+}
+
+.header-title-mobile {
+    margin: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.header-icon {
+    margin-left: 5px;
+}
+
+.cart-button {
+    display: flex !important;
+    justify-content: space-between !important;
+    border-radius: 10px !important;
+    margin: 10px !important;
+    align-items: center;
+}
+
+.cart-count {
+    margin-left: 5px;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    padding: 0 5px;
+}
+
+.cart-icon {
+    margin-right: 5px;
+}
+
+.card-list-container {
+    background-color: white;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    max-width: 1200px;
+}
+
+.loading-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 70vh;
+    align-items: center;
+}
+
+.error-container {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 1.2rem;
+        margin-right: 10px;
+    }
+
+    .card-list {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .card-header {
+        background-color: #F6F7FB;
+    }
+}
+
+@media (max-width: 500px) {
+    .header-title {
+        display: none;
+    }
+
+    .header-title-mobile {
+        margin-right: 0;
+        font-size: 1rem;
+    }
+
+    .header-content {
+        padding: 0 10px;
+    }
+}
